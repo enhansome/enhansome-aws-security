@@ -78,10 +78,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-25T04:13:57Z",
-            "open_issues": 562,
+            "open_issues": 563,
             "owner": "gitleaks",
             "repo": "gitleaks",
-            "stars": 31394,
+            "stars": 31405,
             "topics": [
               "ai-powered",
               "ci-cd",
@@ -120,10 +120,10 @@
             "language": "Go",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-25T01:18:00Z",
-            "open_issues": 635,
+            "open_issues": 636,
             "owner": "trufflesecurity",
             "repo": "trufflehog",
-            "stars": 29749,
+            "stars": 29778,
             "topics": [
               "credentials",
               "devsecops",
@@ -154,10 +154,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T13:09:17Z",
-            "open_issues": 467,
+            "open_issues": 475,
             "owner": "prowler-cloud",
             "repo": "prowler",
-            "stars": 15342,
+            "stars": 15345,
             "topics": [
               "aws",
               "azure",
@@ -232,7 +232,7 @@
             "open_issues": 2,
             "owner": "99designs",
             "repo": "aws-vault",
-            "stars": 8995,
+            "stars": 8993,
             "topics": [
               "aws",
               "aws-vault",
@@ -316,7 +316,7 @@
             "open_issues": 39,
             "owner": "RhinoSecurityLabs",
             "repo": "pacu",
-            "stars": 5404,
+            "stars": 5403,
             "topics": [
               "aws",
               "aws-security",
@@ -369,7 +369,7 @@
             "open_issues": 9,
             "owner": "BishopFox",
             "repo": "cloudfox",
-            "stars": 2634,
+            "stars": 2633,
             "topics": [
               "aws",
               "cloud",
@@ -397,7 +397,7 @@
             "open_issues": 3,
             "owner": "dagrz",
             "repo": "aws_pwn",
-            "stars": 1225,
+            "stars": 1224,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:25.502Z"
@@ -549,7 +549,7 @@
             "id": 672286357,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T20:42:11Z",
+            "last_commit": "2026-11-28T21:26:16Z",
             "open_issues": 0,
             "owner": "welldone-cloud",
             "repo": "aws-lint-iam-policies",
@@ -859,7 +859,7 @@
             "open_issues": 18,
             "owner": "RhinoSecurityLabs",
             "repo": "cloudgoat",
-            "stars": 3802,
+            "stars": 3803,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:25.502Z"
@@ -978,7 +978,7 @@
             "open_issues": 60,
             "owner": "google",
             "repo": "security-research",
-            "stars": 4758,
+            "stars": 4759,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:25.502Z"
@@ -999,7 +999,7 @@
             "open_issues": 60,
             "owner": "google",
             "repo": "security-research",
-            "stars": 4758,
+            "stars": 4759,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:25.502Z"
@@ -1020,7 +1020,7 @@
             "open_issues": 60,
             "owner": "google",
             "repo": "security-research",
-            "stars": 4758,
+            "stars": 4759,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:25.502Z"
@@ -1030,7 +1030,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:34:00.757Z",
+    "last_updated": "2026-11-28T22:49:38.473Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of links, references, books videos, tutorials (Free or Paid), Exploit, CTFs, Hacking Practices etc. which are related to AWS Security",
@@ -1039,10 +1039,10 @@
       "language": null,
       "license": "GPL-3.0",
       "last_commit": "2026-09-14T11:48:53Z",
-      "open_issues": 14,
+      "open_issues": 15,
       "owner": "jassics",
       "repo": "awesome-aws-security",
-      "stars": 1622,
+      "stars": 1623,
       "topics": [
         "awesome",
         "awesome-list",
