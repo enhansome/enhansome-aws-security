@@ -46,7 +46,7 @@
             "open_issues": 1,
             "owner": "appsecco",
             "repo": "breaking-and-pwning-apps-and-servers-aws-azure-training",
-            "stars": 952,
+            "stars": 953,
             "topics": [
               "application-security",
               "aws-security",
@@ -78,10 +78,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-25T04:13:57Z",
-            "open_issues": 563,
+            "open_issues": 568,
             "owner": "gitleaks",
             "repo": "gitleaks",
-            "stars": 31405,
+            "stars": 31432,
             "topics": [
               "ai-powered",
               "ci-cd",
@@ -119,11 +119,11 @@
             "id": 77726177,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-25T01:18:00Z",
-            "open_issues": 636,
+            "last_commit": "2026-11-29T02:36:13Z",
+            "open_issues": 639,
             "owner": "trufflesecurity",
             "repo": "trufflehog",
-            "stars": 29778,
+            "stars": 29800,
             "topics": [
               "credentials",
               "devsecops",
@@ -154,10 +154,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T13:09:17Z",
-            "open_issues": 475,
+            "open_issues": 484,
             "owner": "prowler-cloud",
             "repo": "prowler",
-            "stars": 15345,
+            "stars": 15347,
             "topics": [
               "aws",
               "azure",
@@ -199,7 +199,7 @@
             "open_issues": 17,
             "owner": "toniblyx",
             "repo": "my-arsenal-of-aws-security-tools",
-            "stars": 9543,
+            "stars": 9542,
             "topics": [
               "auditing",
               "aws-infrastructure",
@@ -232,7 +232,7 @@
             "open_issues": 2,
             "owner": "99designs",
             "repo": "aws-vault",
-            "stars": 8993,
+            "stars": 8992,
             "topics": [
               "aws",
               "aws-vault",
@@ -262,7 +262,7 @@
             "open_issues": 298,
             "owner": "nccgroup",
             "repo": "ScoutSuite",
-            "stars": 7889,
+            "stars": 7890,
             "topics": [
               "auditing",
               "aws",
@@ -316,7 +316,7 @@
             "open_issues": 39,
             "owner": "RhinoSecurityLabs",
             "repo": "pacu",
-            "stars": 5403,
+            "stars": 5404,
             "topics": [
               "aws",
               "aws-security",
@@ -369,7 +369,7 @@
             "open_issues": 9,
             "owner": "BishopFox",
             "repo": "cloudfox",
-            "stars": 2633,
+            "stars": 2634,
             "topics": [
               "aws",
               "cloud",
@@ -397,7 +397,7 @@
             "open_issues": 3,
             "owner": "dagrz",
             "repo": "aws_pwn",
-            "stars": 1224,
+            "stars": 1225,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:25.502Z"
@@ -549,7 +549,7 @@
             "id": 672286357,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T21:26:16Z",
+            "last_commit": "2026-11-29T20:15:39Z",
             "open_issues": 0,
             "owner": "welldone-cloud",
             "repo": "aws-lint-iam-policies",
@@ -574,7 +574,7 @@
             "open_issues": 0,
             "owner": "olizimmermann",
             "repo": "s3dns",
-            "stars": 129,
+            "stars": 130,
             "topics": [
               "bucket",
               "buckets",
@@ -830,7 +830,7 @@
                 "open_issues": 117,
                 "owner": "awslabs",
                 "repo": "aws-config-rules",
-                "stars": 1738,
+                "stars": 1737,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:59:25.502Z"
@@ -859,7 +859,7 @@
             "open_issues": 18,
             "owner": "RhinoSecurityLabs",
             "repo": "cloudgoat",
-            "stars": 3803,
+            "stars": 3806,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:25.502Z"
@@ -880,7 +880,7 @@
             "open_issues": 1,
             "owner": "appsecco",
             "repo": "breaking-and-pwning-apps-and-servers-aws-azure-training",
-            "stars": 952,
+            "stars": 953,
             "topics": [
               "application-security",
               "aws-security",
@@ -1030,7 +1030,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:49:38.473Z",
+    "last_updated": "2026-11-29T23:11:08.400Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of links, references, books videos, tutorials (Free or Paid), Exploit, CTFs, Hacking Practices etc. which are related to AWS Security",
@@ -1039,7 +1039,7 @@
       "language": null,
       "license": "GPL-3.0",
       "last_commit": "2026-09-14T11:48:53Z",
-      "open_issues": 15,
+      "open_issues": 16,
       "owner": "jassics",
       "repo": "awesome-aws-security",
       "stars": 1623,
