@@ -78,10 +78,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-25T04:13:57Z",
-            "open_issues": 568,
+            "open_issues": 569,
             "owner": "gitleaks",
             "repo": "gitleaks",
-            "stars": 31432,
+            "stars": 31462,
             "topics": [
               "ai-powered",
               "ci-cd",
@@ -119,11 +119,11 @@
             "id": 77726177,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T02:36:13Z",
-            "open_issues": 639,
+            "last_commit": "2026-12-01T04:25:45Z",
+            "open_issues": 644,
             "owner": "trufflesecurity",
             "repo": "trufflehog",
-            "stars": 29800,
+            "stars": 29821,
             "topics": [
               "credentials",
               "devsecops",
@@ -153,11 +153,11 @@
             "id": 66474729,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T13:09:17Z",
-            "open_issues": 484,
+            "last_commit": "2026-11-30T15:02:16Z",
+            "open_issues": 491,
             "owner": "prowler-cloud",
             "repo": "prowler",
-            "stars": 15347,
+            "stars": 15361,
             "topics": [
               "aws",
               "azure",
@@ -199,7 +199,7 @@
             "open_issues": 17,
             "owner": "toniblyx",
             "repo": "my-arsenal-of-aws-security-tools",
-            "stars": 9542,
+            "stars": 9543,
             "topics": [
               "auditing",
               "aws-infrastructure",
@@ -232,7 +232,7 @@
             "open_issues": 2,
             "owner": "99designs",
             "repo": "aws-vault",
-            "stars": 8992,
+            "stars": 8993,
             "topics": [
               "aws",
               "aws-vault",
@@ -262,7 +262,7 @@
             "open_issues": 298,
             "owner": "nccgroup",
             "repo": "ScoutSuite",
-            "stars": 7890,
+            "stars": 7889,
             "topics": [
               "auditing",
               "aws",
@@ -290,7 +290,7 @@
             "open_issues": 211,
             "owner": "duo-labs",
             "repo": "cloudmapper",
-            "stars": 6288,
+            "stars": 6289,
             "topics": [
               "aws",
               "cytoscape",
@@ -316,7 +316,7 @@
             "open_issues": 39,
             "owner": "RhinoSecurityLabs",
             "repo": "pacu",
-            "stars": 5404,
+            "stars": 5407,
             "topics": [
               "aws",
               "aws-security",
@@ -343,7 +343,7 @@
             "open_issues": 0,
             "owner": "Netflix",
             "repo": "consoleme",
-            "stars": 3193,
+            "stars": 3194,
             "topics": [
               "aws",
               "aws-iam",
@@ -369,7 +369,7 @@
             "open_issues": 9,
             "owner": "BishopFox",
             "repo": "cloudfox",
-            "stars": 2634,
+            "stars": 2636,
             "topics": [
               "aws",
               "cloud",
@@ -518,8 +518,8 @@
             "id": 1279470595,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T14:46:44Z",
-            "open_issues": 36,
+            "last_commit": "2026-11-30T15:24:18Z",
+            "open_issues": 38,
             "owner": "cynative",
             "repo": "cynative",
             "stars": 236,
@@ -549,7 +549,7 @@
             "id": 672286357,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T20:15:39Z",
+            "last_commit": "2026-11-30T17:12:51Z",
             "open_issues": 0,
             "owner": "welldone-cloud",
             "repo": "aws-lint-iam-policies",
@@ -570,7 +570,7 @@
             "id": 965753161,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-23T17:54:00Z",
+            "last_commit": "2026-11-30T18:56:45Z",
             "open_issues": 0,
             "owner": "olizimmermann",
             "repo": "s3dns",
@@ -859,7 +859,7 @@
             "open_issues": 18,
             "owner": "RhinoSecurityLabs",
             "repo": "cloudgoat",
-            "stars": 3806,
+            "stars": 3808,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:25.502Z"
@@ -978,7 +978,7 @@
             "open_issues": 60,
             "owner": "google",
             "repo": "security-research",
-            "stars": 4759,
+            "stars": 4760,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:25.502Z"
@@ -999,7 +999,7 @@
             "open_issues": 60,
             "owner": "google",
             "repo": "security-research",
-            "stars": 4759,
+            "stars": 4760,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:25.502Z"
@@ -1020,7 +1020,7 @@
             "open_issues": 60,
             "owner": "google",
             "repo": "security-research",
-            "stars": 4759,
+            "stars": 4760,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:25.502Z"
@@ -1030,7 +1030,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:11:08.400Z",
+    "last_updated": "2026-12-01T07:45:27.899Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of links, references, books videos, tutorials (Free or Paid), Exploit, CTFs, Hacking Practices etc. which are related to AWS Security",
